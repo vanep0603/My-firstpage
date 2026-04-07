@@ -1,0 +1,42 @@
+* {
+    
+    font-family: century gothic;
+    
+}
+form{
+    background-image:url(cute6.gif);
+    text-align: center;
+    margin: 0 auto;
+    height: auto;
+    width: 400px;
+    background-color:#ffffff;
+    max-width: 500px;
+    padding: 20px;
+
+    
+  
+   
+}
+input {
+    padding: 15px;
+    display: inline-block;
+    
+   
+    
+}
+body{
+    background-color:#C39BD3 ;
+    opacity: 0.5;
+    margin: 150px;
+    background-repeat: no-repeat;
+    color:rgb(12, 12, 12);
+    background-position: center;
+  
+    
+}
+label{
+   font-size: 10;
+ display: inline-block;
+  width: 100px;
+ 
+}

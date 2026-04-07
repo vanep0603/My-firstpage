@@ -1,0 +1,84 @@
+body {
+  margin:0;
+}
+
+.bg {
+  animation:slide 3s ease-in-out infinite alternate; /* animaciones para el primer bg */
+  background-image: linear-gradient(-60deg, #273746 30%,  #273746 70%);
+  bottom:0;
+  left:-50%;
+  opacity:.5;
+  position:fixed;
+  right:-50%;
+  top:0;
+  z-index:-1;
+}
+
+.bg2 {
+  animation-direction:alternate-reverse;   /* animaciones para el segundo bg */
+  animation-duration:4s;
+}
+
+.bg3 {
+  animation-duration:5s;  /* animaciones para el tercer bg */
+}
+
+.content {   /* aestilo para el contet  */
+  background-color:rgba(255,255,255,.8);
+  border-radius:.25em;
+  box-shadow:0 0 .25em rgba(0,0,0,.25);
+  box-sizing:border-box;
+  left:50%;
+  padding:10vmin;
+  position:fixed;
+  text-align:center;
+  top:50%;
+  transform:translate(-50%, -50%);
+}
+
+
+@keyframes slide {       /* transformaciones */
+  0% {
+    transform:translateX(-25%);
+  }
+  100% {
+    transform:translateX(25%);
+  }
+}
+p{
+  font-style: oblique;
+  font-family: cooper black;
+  color:  #EBC3A9;
+  font-size: 40px;
+}
+div{
+  font-family: arial;
+  color: white;
+}
+footer{
+  font-style: initial;
+  font-family: MV Boli;
+  color: white;
+  font-size: 30px;
+}
+div#uno{
+ font-style: initial;
+  font-family: MV Boli;
+  color: white;
+  font-size: 30px;
+}
+div#dos{
+  font-style: initial;
+  font-family: MV Boli;
+  color: white;
+  font-size: 30px;
+}
+table {
+  border-style: double;
+}
+td{
+  font-style: initial;
+  font-family: MV Boli;
+  color: white;
+  font-size: 18 px;
+}

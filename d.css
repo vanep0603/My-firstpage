@@ -1,0 +1,28 @@
+body{
+    background-color:  #FDFEFE;
+}
+div{
+    font-style: initial;
+  font-family: cooper black;
+  color: #EBC3A9;
+  font-size: 20px;      
+}
+form{
+    text-align: center;
+    margin: 0 auto;
+    height: auto;
+    width: 600;
+    background-color:#ffffff;
+    max-width: 400px;
+}
+input {
+    padding: 15px;
+    display: inline-block;
+}
+
+label{
+   font-size: 10;
+ display: inline-block;
+  width: 400px;
+ 
+}
